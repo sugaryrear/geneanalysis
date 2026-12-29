@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-labelledby="title">
+  <title id="title">Insulin release illustration</title>
+  <g stroke="#263e47" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <path d="M22 18h42l10 10v43a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V28a10 10 0 0 1 8-10Z" fill="#f3d982"/>
+    <path d="M22 25h39v46H22a7 7 0 0 1-7-7V33a8 8 0 0 1 7-8Z" fill="#fff8df"/>
+    <path d="M24 33h31M24 43h31M24 53h31M24 63h31M34 28v40m12-40v40" fill="none" stroke="#f0d998" stroke-width="2"/>
+    <path d="M54 46c0-7 7-12 15-12s15 5 15 12" fill="#fff"/>
+    <path d="M48 48h43v9a21 21 0 0 1-43 0z" fill="#f6ca45"/>
+    <path d="M48 49h43M58 45c1-5 5-8 11-8s10 3 11 8" fill="none"/>
+    <path d="M62 43c2-4 8-4 10 0" fill="none" stroke="#fff" stroke-width="4"/>
+  </g>
+</svg>
+

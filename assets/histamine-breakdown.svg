@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="96" viewBox="0 0 129 96" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Histamine breakdown warning</title>
+  <desc id="desc">A glass containing a red drink beside an information warning symbol.</desc>
+  <defs>
+    <clipPath id="glass">
+      <path d="M39 19h31l-2.8 31.7A14.6 14.6 0 0 1 52.7 64h-.4a14.6 14.6 0 0 1-14.5-13.3L35 19Z"/>
+    </clipPath>
+  </defs>
+  <path d="M39 19h31l-2.8 31.7A14.6 14.6 0 0 1 52.7 64h-.4a14.6 14.6 0 0 1-14.5-13.3L35 19Z" fill="#fff" stroke="#263654" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M35.8 36h36l-1.6 15.1A17.2 17.2 0 0 1 53 66h-1a17.2 17.2 0 0 1-17.1-14.9L33 36Z" fill="#a50000" clip-path="url(#glass)"/>
+  <path d="M39 19h31M51 64v7m0 0h15m-15 0H44" stroke="#263654" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m75 52 10-1 12 7v17H75V52Z" fill="#fff" stroke="#263654" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m75 52 10-1v9l-10-2v-6Z" fill="#f5e6a8" stroke="#263654" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M85 51v9l12 6" stroke="#263654" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="25" cy="82" r="11.5" fill="#fff" stroke="#385466" stroke-width="3"/>
+  <path d="M25 75.5v8" stroke="#385466" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="25" cy="88.5" r="1.7" fill="#385466"/>
+</svg>
+

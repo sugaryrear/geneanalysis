@@ -1,0 +1,15 @@
+.vitamins-tabs, .intolerance-tabs, .sports-performance-tabs, .addictions-risk-tabs { height: auto !important; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .25rem; overflow: visible; }
+.vitamins-tabs [role="tab"], .intolerance-tabs [role="tab"], .sports-performance-tabs [role="tab"], .addictions-risk-tabs [role="tab"] { width: 100%; min-width: 0; white-space: normal; text-align: center; }
+@media (max-width: 1023px) { .vitamins-tabs, .intolerance-tabs, .sports-performance-tabs, .addictions-risk-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .vitamins-tabs, .intolerance-tabs, .sports-performance-tabs, .addictions-risk-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 479px) { .vitamins-tabs, .intolerance-tabs, .sports-performance-tabs, .addictions-risk-tabs { grid-template-columns: repeat(1, minmax(0, 1fr)); } }
+[role="tab"][data-state="active"] { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+[role="tab"][data-state="inactive"] { background: hsl(var(--secondary)); color: hsl(var(--secondary-foreground)); box-shadow: none; }
+#root footer { display: none; }
+#demo-loading { position: fixed; inset: 0; z-index: 9999; min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: linear-gradient(to bottom, hsl(var(--background)), hsl(var(--muted) / .2)); color: hsl(var(--foreground)); font-family: ui-sans-serif, system-ui, sans-serif; }
+.demo-loading-card { width: min(100%, 28rem); padding: 2.5rem 2rem; border: 1px solid hsl(var(--border)); border-radius: .75rem; background: hsl(var(--card)); box-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1); text-align: center; }
+.demo-loading-spinner { width: 2.25rem; height: 2.25rem; margin: 0 auto 1.25rem; border: 3px solid hsl(var(--primary) / .2); border-top-color: hsl(var(--primary)); border-radius: 9999px; animation: demo-loading-spin 1s linear infinite; }
+.demo-loading-title { margin: 0; font-size: 1.25rem; font-weight: 700; }
+.demo-loading-copy { margin: .5rem 0 0; color: hsl(var(--muted-foreground)); font-size: .9rem; }
+@keyframes demo-loading-spin { to { transform: rotate(360deg); } }
+[class="bg-primary/10 border-b border-primary/20 px-4 py-2.5"] { display: none !important; }
