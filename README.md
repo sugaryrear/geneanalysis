@@ -3,7 +3,8 @@
 
 
 
-![Uploading healthimg.png…]()
+<img width="1903" height="899" alt="healthimg" src="https://github.com/user-attachments/assets/31ae2d86-96b6-418f-a6f2-f41552ae7bd2" />
+
 # Genes on a Fork — static demo
 
 This folder is a portable GitHub Pages package for the browser-based demo currently served by `demo.php`. It turns the existing PHP wrapper into ordinary HTML while preserving the client-side app, existing demo content, styles, illustrations, and local WebAssembly-backed database. GitHub Pages does not run PHP.
